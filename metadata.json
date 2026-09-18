@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Popper 3D",
+  "description": "Real-time 3D voxel generative art studio transforming live camera, video, and image feeds into interactive, animated 3D pixel worlds.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
